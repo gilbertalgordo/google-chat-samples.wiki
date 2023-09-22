@@ -8,3 +8,5 @@ Welcome to the google-chat-samples wiki!
 
 [![Build and Deploy to GKE](https://github.com/gilbertalgordo/google-chat-samples/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/google-chat-samples/actions/workflows/google.yml)
 
+[![Build and Deploy to GKE](https://github.com/gilbertalgordo/google-chat-samples/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/google-chat-samples/actions/workflows/google.yml)
+
